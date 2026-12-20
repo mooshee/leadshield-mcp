@@ -1,5 +1,7 @@
 # LeadShield
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-leadshield-mcp-f7ad9d7d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-leadshield-mcp-f7ad9d7d)
+
 Author: Daniel Hallman
 
 Preview contact form screening, manage rules for connected sites, review retained blocked messages, and generate setup instructions.
